@@ -1,0 +1,4 @@
+Quantum Secure Email - Attachment Test
+
+This is a sample text file for testing the email attachment feature.
+If you can open this file from the Inbox, the attachment feature is working correctly.
